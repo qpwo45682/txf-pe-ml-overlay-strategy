@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Outputs (do not commit by default)
+outputs/*
+!outputs/.gitkeep
+
+# Optional: if you don't want to track the compatibility copy at repo root
+# (scripts/run.py will regenerate it from ./data/TXF_60.csv)
+TXF_60.csv
