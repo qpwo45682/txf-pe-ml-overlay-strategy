@@ -1,6 +1,5 @@
-# TXF 以排列熵（PE）為狀態濾網的趨勢策略（含 ML Overlay）
+# 以排列熵（PE）為狀態濾網搭配機器學習的台指期趨勢策略含
 
-本專案為一個**可重現、可直接執行**的量化研究倉庫，研究標的為台指期（TXF）60 分鐘 K 線。
 核心策略為**均線交叉的趨勢追蹤模型**，搭配 **Permutation Entropy（PE）市場狀態濾網**，
 並在進場時引入 **機器學習（ML Overlay）**，用於動態調整交易決策參數。
 
@@ -10,7 +9,6 @@ ML Overlay 僅於「進場時點」生效，負責決定：
 - 離散化部位大小（position sizing）
 - ATR 停損倍數（dynamic stop distance）
 
-本倉庫設計目標為：**clone 後即可完整執行研究流程**，且**核心策略管線保持逐字不變**。
 
 ---
 
@@ -19,9 +17,9 @@ ML Overlay 僅於「進場時點」生效，負責決定：
 ```
 .
 ├─ src/
-│  └─ strategy_pipeline_unchanged.py   # 原始策略與研究管線（未修改）
+│  └─ strategy_pipeline_unchanged.py   
 ├─ scripts/
-│  └─ run.py                           # 專案入口（資料相容處理 + 執行）
+│  └─ run.py                           
 ├─ data/
 │  └─ TXF_60.csv                       # 研究資料（必要）
 ├─ docs/
